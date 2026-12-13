@@ -18,7 +18,7 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 10. Run the Django development server and perform all CRUD operations through the web browser.
 
 ## PROGRAM
-
+```
 models.py
 
 from django.db import models
@@ -40,7 +40,7 @@ from django.contrib import admin
 from .models import Student
 
 admin.site.register(Student)
-
+```
 ## OUTPUT
 ![alt text](<Screenshot 2026-12-13 172030.png>)
 
