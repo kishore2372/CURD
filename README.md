@@ -19,11 +19,32 @@ To develop a Django-based web application that performs CRUD (Create, Read, Upda
 
 ## PROGRAM
 
+models.py
 
+from django.db import models
+
+class Student(models.Model):
+    name = models.CharField(max_length=100)
+    roll_number = models.CharField(max_length=20)
+    email = models.EmailField()
+    department = models.CharField(max_length=50)
+    age = models.IntegerField()
+
+    def __str__(self):
+        return self.name
+
+
+admin.py
+
+from django.contrib import admin
+from .models import Student
+
+admin.site.register(Student)
 
 ## OUTPUT
+![alt text](<Screenshot 2026-12-13 172030.png>)
 
-
+![alt text](<Screenshot 2026-12-13 172056.png>)
 
 ## RESULT
 
